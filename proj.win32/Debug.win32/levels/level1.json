@@ -1,0 +1,78 @@
+{
+  "Playfield": [
+    {
+      "CardFace": 1,
+      "CardSuit": 0,
+      "Position": {
+        "x": 250,
+        "y": 1400
+      }
+    },
+    {
+      "CardFace": 2,
+      "CardSuit": 1,
+      "Position": {
+        "x": 540,
+        "y": 1400
+      }
+    },
+    {
+      "CardFace": 3,
+      "CardSuit": 2,
+      "Position": {
+        "x": 830,
+        "y": 1400
+      }
+    },
+    {
+      "CardFace": 4,
+      "CardSuit": 3,
+      "Position": {
+        "x": 250,
+        "y": 900
+      }
+    },
+    {
+      "CardFace": 5,
+      "CardSuit": 0,
+      "Position": {
+        "x": 540,
+        "y": 900
+      }
+    },
+    {
+      "CardFace": 6,
+      "CardSuit": 1,
+      "Position": {
+        "x": 830,
+        "y": 900
+      }
+    }
+  ],
+  "Stack": [
+    {
+      "CardFace": 0,
+      "CardSuit": 2,
+      "Position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "CardFace": 7,
+      "CardSuit": 0,
+      "Position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "CardFace": 8,
+      "CardSuit": 3,
+      "Position": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  ]
+}
